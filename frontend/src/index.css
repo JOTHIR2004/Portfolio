@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Balsamiq+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch&display=swap');
+
+@import "tailwindcss";
+
+@theme{
+  --font-bans:Balsamiq Sans ,sans-serif;
+  --font-orbitron:Orbitron,sans-serif;
+  --font-Anton:Anton,sans-serif;
+  --font-SSNotch:Stack Sans Notch,sans-serif;
+  --color-porange:#fe812d;
+  --color-dblue:#233d4d;
+  --color-palewhite:#EEF4ED;
+  --color-royalblue:#4169E1;
+  --color-litebeige:#e8d8c9;
+  --color-gunmetal:#2C3539;
+}
